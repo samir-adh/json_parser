@@ -1,6 +1,5 @@
 #pragma once
 #include "json_value.h"
-#include <gtest/gtest_prod.h>
 #include <string>
 #include <string_view>
 
